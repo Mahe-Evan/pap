@@ -40,3 +40,7 @@ create a local data file. You need an internet connection.
 ## Dataset source
 
 [Spotify Tracks Dataset on Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)
+
+## Documentation
+
+For the analysis, we use the lib panda. Here is the link of the documentation: [pandas.pydata.org](https://pandas.pydata.org/docs/)
